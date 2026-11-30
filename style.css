@@ -791,3 +791,46 @@ footer a {
     transition: none !important;
   }
 }
+
+.district-settings {
+  max-width: 900px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.district-settings summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+}
+.district-inputs,
+.district-inputs form {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.district-inputs {
+  margin: 12px 0;
+}
+.district-inputs label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+.district-inputs input,
+.district-inputs select,
+.district-inputs button {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 4px 8px;
+  background: #fcfbf6;
+  color: #193d35;
+}
+.district-status {
+  margin: 6px 0 0;
+  color: #265046;
+}

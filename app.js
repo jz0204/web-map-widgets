@@ -1,7 +1,7 @@
 import { games, byId } from "./games/catalog.js";
 import { glyph } from "./games/icons.js";
 const $ = (s) => document.querySelector(s);
-const features = ["snowline", "duck-signal", "kaiju-cakewalk"];
+const features = ["afterlight-atlas", "snowline", "midnight-soundings"];
 let slide = 0,
   category = "All games",
   savedView = false,
@@ -21,13 +21,17 @@ function icons(root = document) {
 function feature(n) {
   slide = (n + features.length) % features.length;
   const g = byId[features[slide]];
-  $("#hero-image").src = slide
-    ? "./assets/covers/" + g.id + ".webp"
-    : "./assets/snowline.webp";
+  $("#hero-image").src =
+    g.id === "afterlight-atlas"
+      ? "./assets/afterlight.webp"
+      : g.id === "snowline"
+        ? "./assets/snowline.webp"
+        : "./assets/covers/" + g.id + ".webp";
   $("#feature-name").textContent = g.name;
-  $("#feature-copy").textContent = slide
-    ? g.blurb
-    : "Carve through the pines on an endless 3D mountain.";
+  $("#feature-copy").textContent =
+    g.id === "afterlight-atlas"
+      ? "Lead a lantern crew through a real neighborhood after dark."
+      : g.blurb;
   $("#featured-play").href = "#game/" + g.id;
   $("#slide").textContent = slide + 1 + " / " + features.length;
 }
