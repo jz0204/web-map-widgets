@@ -64,11 +64,13 @@ export function rand(seed) {
     return seed / 4294967296;
   };
 }
-export function layer(paint) {
+export function layer(paint, scale = 1) {
   const el = document.createElement("canvas");
-  el.width = W;
-  el.height = H;
-  paint(el.getContext("2d"));
+  el.width = Math.round(W * scale);
+  el.height = Math.round(H * scale);
+  const ctx = el.getContext("2d");
+  if (scale !== 1) ctx.scale(scale, scale);
+  paint(ctx);
   return el;
 }
 export function pointerCursor(c, p) {

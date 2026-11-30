@@ -1,5 +1,60 @@
 export const games = [
   {
+    id: "afterlight-atlas",
+    name: "Afterlight Atlas",
+    type: "Strategy",
+    tag: "3D zombie survival",
+    blurb: "Get six neighbors home before a city of shadows wakes.",
+    guide:
+      "Pick Helsinki, Monaco, or load your own neighborhood below. Guide the lantern keeper along real streets to two amber beacons, then return to the mint shelter. Survive three nights as more shades appear. A lantern pulse buys time near a crowd.",
+    controls:
+      "Tap streets or beacons to route · E follows a beacon · Space pulses · Z changes zoom",
+  },
+  {
+    id: "caldera-courier",
+    name: "Caldera Courier",
+    type: "Arcade",
+    tag: "3D survey flight",
+    blurb: "Deliver the morning mail by glider over an Auckland crater.",
+    guide:
+      "Bank through the striped mail rings on three flights across Maungawhau. The glider follows the rising air. Use the thermal reserve for extra lift as the ground climbs. Each leg changes the wind and the delivery line.",
+    controls:
+      "← → or A / D to bank · ↑, W or Space to lift · Drag to steer or hold the flight pads",
+  },
+  {
+    id: "eyewall-dispatch",
+    name: "Eyewall Dispatch",
+    type: "Puzzle",
+    tag: "Hurricane archive",
+    blurb: "Call the next turn of a hurricane before the archive reveals it.",
+    guide:
+      "Choose Katrina, Sandy, or Maria. Use the past storm track, wind and pressure to predict the eye position 24 hours ahead. File three forecasts and watch the actual observations unfold. Shorter errors score more points.",
+    controls:
+      "Tap the chart or aim with arrow keys · Enter issues a forecast or advances the report",
+  },
+  {
+    id: "blue-hour-relay",
+    name: "Blue Hour Relay",
+    type: "Arcade",
+    tag: "Orbital radio",
+    blurb: "Send three postcards from a satellite as the Earth turns below.",
+    guide:
+      "Choose a 38°, 61°, or 82° orbit and watch its ground track cross the globe. Transmit while your satellite is above the receiving station’s horizon. The closer the pass, the stronger the signal and the higher the score.",
+    controls:
+      "← → change orbital plane · Space transmits · Advance time skips 90 mission seconds",
+  },
+  {
+    id: "midnight-soundings",
+    name: "Midnight Soundings",
+    type: "Arcade",
+    tag: "3D ocean expedition",
+    blurb: "Pilot a little yellow sub into the deep and record the ridge.",
+    guide:
+      "Visit three hydrophones along the Hawaiian Ridge or Aleutian Trench. Plot a course and adjust ballast to within 300 m of each listening depth, then record. Rise to clear shallow ridges. The battery recharges near the surface.",
+    controls:
+      "Tap the seafloor or mini-chart to navigate · Arrow keys steer · Ballast sets depth · Space records",
+  },
+  {
     id: "duck-signal",
     name: "Duck Signal",
     type: "Puzzle",

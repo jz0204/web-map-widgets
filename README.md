@@ -1,6 +1,6 @@
 # Map Arcade
 
-A collection of eleven playable, map-powered browser games. Start at the library, filter by genre, or bookmark a game on your device. Each game has a shareable URL such as `#game/snowline`.
+A collection of sixteen playable, map-powered browser games. Start at the library, filter by genre, or bookmark a game on your device. Each game has a shareable URL such as `#game/snowline`.
 
 ## Run locally
 
@@ -23,6 +23,11 @@ Serve the resulting `dist/` directory with any static HTTP host. URLs and assets
 
 | Game               | What geography contributes                                                           |
 | ------------------ | ------------------------------------------------------------------------------------ |
+| Afterlight Atlas   | Rescue keepers across an extruded OpenStreetMap street network in Helsinki, Monaco, or a custom district. |
+| Caldera Courier    | Fly three mail routes over a 10 m elevation survey of Auckland’s Maungawhau. |
+| Eyewall Dispatch   | Place 24-hour forecasts and verify them against NOAA’s historical Atlantic hurricane tracks. |
+| Blue Hour Relay    | Time transmissions between a modeled satellite and six geolocated cities on a Natural Earth globe. |
+| Midnight Soundings | Pilot a sub across measured Pacific seafloor relief and record hydrophones at different listening depths. |
 | Duck Signal        | Intersect three distance bands in a daily harbor search.                             |
 | Last Train Home    | Choose timed connections across a Boston station graph.                              |
 | Pizza Turf         | Two players compete for connected city blocks and river crossings.                   |
@@ -40,6 +45,8 @@ Serve the resulting `dist/` directory with any static HTTP host. URLs and assets
 The library downloads the selected game module on demand. The game runner uses a fixed simulation step, capped render resolution and event-driven painting for stationary games. Switching games releases the canvas resources and input listeners. Pausing or hiding the tab suspends play.
 
 Snowline uses native WebGL with nine reusable terrain sections, a shared spruce atlas and a small repeating snow texture. The camera, track marks, lighting, collisions and mini-map use the same world coordinates. A software perspective renderer handles browsers without WebGL. No map tiles, live geocoding or third-party runtime scripts are required.
+
+Afterlight Atlas bundles two districts. A player can also enter coordinates to request buildings and streets from the public Overpass service, or import a local WGS84 GeoJSON FeatureCollection with street lines and building polygons. Third-party availability only affects coordinate lookup. The other four new games bundle their geographic data. Their renderers cache city geometry, the globe, the seafloor and stationary charts. Caldera Courier samples its elevation and color grid front to back and paints only newly visible spans of each screen column.
 
 Image and terrain provenance, illustration credits and font licenses are in [Game credits](credits.html). The transit timetable is fictional.
 

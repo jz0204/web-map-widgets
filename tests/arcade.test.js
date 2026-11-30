@@ -6,9 +6,9 @@ import { Mountain, courseCenter, elevation } from "../games/snowline/world.js";
 import { tileMesh, TILE } from "../games/snowline/mesh.js";
 import { create as pinball } from "../games/arcade/contour-pinball.js";
 
-test("each of the eleven deep links has artwork and a playable module", async () => {
-  assert.equal(games.length, 11);
-  assert.equal(new Set(games.map((g) => g.id)).size, 11);
+test("each of the sixteen deep links has artwork and a playable module", async () => {
+  assert.equal(games.length, 16);
+  assert.equal(new Set(games.map((g) => g.id)).size, 16);
   for (const { id } of games) {
     await access(new URL("../assets/covers/" + id + ".webp", import.meta.url));
     const module = await import(
