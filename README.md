@@ -45,6 +45,6 @@ Image and terrain provenance, illustration credits and font licenses are in [Gam
 
 ## GitHub Pages
 
-The static release can be served from the root of the `gh-pages` branch. The included GitHub Actions workflow also tests, builds and deploys `dist/` when the repository uses **Settings → Pages → Source → GitHub Actions**. It runs on pushes to `main` or by manual dispatch.
+The repository serves the root of the `gh-pages` branch. A push to `main` runs the tests, builds the static site, fast-forwards the publication branch, requests a native Pages build and checks the public release revision. The workflow preserves the custom domain file if one is configured. You can also publish an already-tested build with `node scripts/publish.js` using a Git identity with write access.
 
-The project site uses [jz0204.github.io/web-map-widgets](https://jz0204.github.io/web-map-widgets/).
+Play at [jz0204.github.io/web-map-widgets](https://jz0204.github.io/web-map-widgets/).
