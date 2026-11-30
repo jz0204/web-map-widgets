@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta
+      name="description"
+      content="Play eleven small map-powered browser games in Map Arcade, from alpine skiing to a daily rubber-duck hunt."
+    />
+    <title>Map Arcade — Game library</title>
+    <link rel="icon" href="data:," />
+    <link
+      rel="preload"
+      href="./assets/fonts/barlow-condensed.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#library" aria-label="Map Arcade home"
+          ><span class="mark" aria-hidden="true"><i data-icon="brand"></i></span
+          >Map Arcade</a
+        >
+        <nav aria-label="Main">
+          <a id="nav-library" href="#library"><i data-icon="grid"></i>Arcade</a
+          ><a id="nav-saved" href="#saved"
+            ><i data-icon="bookmark"></i>Saved
+            <small id="saved-count">0</small></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="home" class="wrap">
+      <section class="hero" aria-labelledby="feature-name">
+        <img
+          id="hero-image"
+          src="./assets/snowline.webp"
+          alt=""
+          fetchpriority="high"
+        />
+        <div class="shade"></div>
+        <div class="hero-copy">
+          <div class="feature-label"><span></span>Featured game</div>
+          <h1 id="feature-name">Snowline</h1>
+          <p id="feature-copy">
+            Carve through the pines on an endless 3D mountain.
+          </p>
+          <a class="play" id="featured-play" href="#game/snowline"
+            ><i data-icon="play"></i>Play game</a
+          >
+        </div>
+        <div class="carousel">
+          <button id="prev" aria-label="Previous featured game">‹</button
+          ><span id="slide">1 / 3</span
+          ><button id="next" aria-label="Next featured game">›</button>
+        </div>
+      </section>
+      <section id="library" aria-labelledby="library-name">
+        <div class="library-head">
+          <div class="lib-title">
+            <span class="section-line"></span>
+            <h2 id="library-name">Game library</h2>
+            <span id="total">11</span>
+          </div>
+          <div class="filters" id="filters" aria-label="Game category"></div>
+        </div>
+        <div id="cards" class="cards"></div>
+        <p id="empty" hidden></p>
+      </section>
+    </main>
+    <main id="player" class="wrap" hidden>
+      <a class="back" href="#library">← Game library</a>
+      <div class="game-head">
+        <div>
+          <p id="game-tag" class="kicker"></p>
+          <h1 id="game-name"></h1>
+        </div>
+        <button id="save-active" class="soft"></button>
+      </div>
+      <div class="play-layout">
+        <section class="cabinet" id="cabinet" aria-label="Game area">
+          <div id="stage" tabindex="0">
+            <canvas id="screen" aria-label="Interactive game board"></canvas>
+            <div id="cover" class="cover">
+              <div>
+                <h2 id="cover-title"></h2>
+                <p id="cover-detail"></p>
+                <button class="play" id="go"></button>
+              </div>
+            </div>
+          </div>
+          <div class="toolbar">
+            <div id="stats"></div>
+            <div class="tools">
+              <button
+                id="sound"
+                title="Toggle sound"
+                aria-label="Turn sound on"
+              >
+                <i data-icon="muted"></i></button
+              ><button
+                id="pause"
+                title="Pause or resume (P)"
+                aria-label="Pause game"
+              >
+                <i data-icon="pause"></i></button
+              ><button
+                id="restart"
+                title="Restart game"
+                aria-label="Restart game"
+              >
+                <i data-icon="restart"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+        <aside class="guide">
+          <span class="guide-icon"><i data-icon="gamepad"></i></span>
+          <h2>How to play</h2>
+          <p id="guide-copy"></p>
+          <p class="inputs" id="control-copy"></p>
+          <div id="best-line"></div>
+        </aside>
+      </div>
+      <div id="actions" class="actions"></div>
+      <p id="message" role="status" aria-live="polite"></p>
+      <div id="extra"></div>
+    </main>
+    <footer class="wrap">
+      <span>Map Arcade</span><a href="./credits.html">Game credits</a>
+    </footer>
+    <noscript>Enable JavaScript to play the arcade.</noscript>
+  </body>
+</html>
